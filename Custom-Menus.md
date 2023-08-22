@@ -16,7 +16,7 @@ The available options for custom menus are:
 - `BooleanSupplier condition` - *Conditions for displaying this menu.*
 - `Menu.Properties properties` - *Optional menu properties.*
    - `apply(Runnable apply)` - *Code to run when this menu is applied.*
-   - `music(Music music)` - *Music to play in this menu.`
+   - `music(Music music)` - *Music to play in this menu.*
    - `background(Menu.Properties.Background background)` - *Optional dirt background replacement properties.*
       - `regularBackground(ResourceLocation regularBackground)` - *Regular dirt background.*
       - `darkBackground(ResourceLocation darkBackground)` - *Lighter dirt background.*
